@@ -13,3 +13,7 @@ coverage/
 /docs/research/
 /.agents/
 config.bat
+
+.env
+.env.*
+!.env.example
